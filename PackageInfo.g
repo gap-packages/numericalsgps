@@ -139,7 +139,7 @@ rec(
   FirstNames    := "Chris",
   IsAuthor      := false,
   IsMaintainer  := false,
-  WWWHome       := "https://www.math.ucdavis.edu/~coneill"
+  WWWHome       := "https://cdoneill.sdsu.edu/"
 ),
 
 rec(
