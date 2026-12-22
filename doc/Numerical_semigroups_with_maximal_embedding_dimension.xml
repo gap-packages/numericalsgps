@@ -252,7 +252,7 @@ false
                 <ManSection>
                     <Oper Arg="s" Name="DecomposeIntoArfIrreducibles"></Oper>
                     <Description>
-                        <A>s</A> is an Arf numerical semigroup. The output is a set of Arf irreuducible numerical semigroups whose intersection is <A>s</A>. This decomposition is not redundant in the sense that no semigroup can be removes. The implementation is based on <Cite Key="SUER"></Cite>. 
+                        <A>s</A> is an Arf numerical semigroup. The output is a set of Arf irreducible numerical semigroups whose intersection is <A>s</A>. This decomposition is not redundant in the sense that no semigroup can be removed. The implementation is based on <Cite Key="SUER"></Cite>. 
                         <Example><![CDATA[
 gap> s:=NumericalSemigroup(6,9,11,13,14,16);;
 gap> List(DecomposeIntoArfIrreducibles(s),MinimalGenerators);

@@ -7,7 +7,7 @@
                     Definitions and basic operations
                 </Heading>
 
-                We describe in this section the basic functions to create and compute notable elements of ideals of numerical semigroups. We also include iterators and functions to treat ideals as lists, which easies the access to its elements.
+                We describe in this section the basic functions to create and compute notable elements of ideals of numerical semigroups. We also include iterators and functions to treat ideals as lists, which eases the access to its elements.
 
                 <ManSection>
                     <Func Arg="l,S" Name="IdealOfNumericalSemigroup"></Func>
@@ -649,7 +649,7 @@ true
 <ManSection>
     <Prop Arg="I" Name="IsStable" Label="for ideals of a numerical semigroup"></Prop>
     <Description>
-        <A>I</A> is an ideal of a numerical semigroup; checks if <M><A>I</A>+<A>I</A> = \min(<A>I</A>)+<A>I</A></M>. If <M>\min(<A>I</A>)=0</M>, this is equivalent to say that <A>I</A> is idempotent.
+        <A>I</A> is an ideal of a numerical semigroup; checks if <M><A>I</A>+<A>I</A> = \min(<A>I</A>)+<A>I</A></M>. If <M>\min(<A>I</A>)=0</M>, this is equivalent to saying that <A>I</A> is idempotent.
 
                         <Example><![CDATA[
 gap> s:=NumericalSemigroup(3,5,7);;
@@ -684,7 +684,7 @@ false
 <ManSection>
     <Prop Arg="I" Name="IsUlrich"></Prop>
     <Description>
-        <A>I</A> is an ideal of a numerical semigroup <M>S</M>; checks if <A>I</A> is Ulrich, that is, if <A>I</A> is principal or it is stable, integral, proper, and <M><A>I</A>\setminus 2<A>I</A></M> is de disjoint union of <M>(S\setminus<A>I</A>)+x</M> with <M>x</M> running over the minimal generators of <A>I</A>.
+        <A>I</A> is an ideal of a numerical semigroup <M>S</M>; checks if <A>I</A> is Ulrich, that is, if <A>I</A> is principal or it is stable, integral, proper, and <M><A>I</A>\setminus 2<A>I</A></M> is the disjoint union of <M>(S\setminus<A>I</A>)+x</M> with <M>x</M> running over the minimal generators of <A>I</A>.
 
                         <Example><![CDATA[
 gap> s:=NumericalSemigroup(3,5,7);;
@@ -802,7 +802,7 @@ true
 <ManSection>
   <Prop Arg="E" Name="IsAlmostCanonicalIdeal"></Prop>
   <Description>
-    <A>E</A> is an ideal of a numerical semigroup, say <M>S</M>. Set <M>I</M> to be a translation of <A>E</A> so that its conductor is the same as the conductor of <M>S</M>, and let <M>M</M> and <M>K</M> be the maximal and canonical ideals of <M>S</M>, respectively. Then <A>E</A> is almost canonical if <M>I-M=K-M</M> (see <Cite Key="gas-semigroups"></Cite>). Determines if <A>E</A> almost canonical.
+    <A>E</A> is an ideal of a numerical semigroup, say <M>S</M>. Set <M>I</M> to be a translation of <A>E</A> so that its conductor is the same as the conductor of <M>S</M>, and let <M>M</M> and <M>K</M> be the maximal and canonical ideals of <M>S</M>, respectively. Then <A>E</A> is almost canonical if <M>I-M=K-M</M> (see <Cite Key="gas-semigroups"></Cite>). Determines if <A>E</A> is almost canonical.
 
 <Example><![CDATA[
 gap> s:=NumericalSemigroup(3,5,7);;
@@ -839,7 +839,7 @@ gap> MinimalGenerators(TraceIdeal(s));
                         <A>S</A> is a numerical semigroup.
                         <P/>
 
-                         Computes the type sequence of a numerical semigroup. That is, the secuence <M>t_i(<A>S</A>)=\sharp(<A>S</A>(i)\setminus <A>S</A>(i-1))</M>, with <M><A>S</A>(i)=\{ s\in S\mid s\ge s_i\}</M> and <M>s_i</M> the <M>i</M>th element of <A>S</A>.
+                         Computes the type sequence of a numerical semigroup. That is, the sequence <M>t_i(<A>S</A>)=\sharp(<A>S</A>(i)\setminus <A>S</A>(i-1))</M>, with <M><A>S</A>(i)=\{ s\in S\mid s\ge s_i\}</M> and <M>s_i</M> the <M>i</M>th element of <A>S</A>.
                          <P/>
                         This function is the implementation of the algorithm given in
                         <Cite Key="BDF97"></Cite>.
@@ -1140,7 +1140,7 @@ true
 <A>I</A> is an ideal and <A>n</A> is an integer.
  					Computes the set of elements <M>x</M> of <A>I</A>  such that <M>x-</M><A>n</A> is not in the ideal <A>I</A>,
 					where <A>n</A> is supposed to be in the ambient semigroup of <A>I</A>.
-					The element in the <M>i</M>th position of the output list (starting in 0) is congruent with <M>i</M> modulo <A>n</A>. See <Cite Key="ASICMNS"></Cite>
+					The element in the <M>i</M>th position of the output list (starting at 0) is congruent with <M>i</M> modulo <A>n</A>. See <Cite Key="ASICMNS"></Cite>
 
                        <Example><![CDATA[
 gap> s:=NumericalSemigroup(10,11,13);;
@@ -1172,7 +1172,7 @@ gap> AperyList(i);
                     <Oper Arg="I,n" Name="KunzCoordinates" Label="for ideals of numerical semigroups with respect to element"/>
                     <Description>
                     <A>I</A> is an ideal and <A>n</A> is an integer that must be in the ambient numerical semigroup of <A>I</A>.
- 					Computes the a tuple <M>(k_1,\dots,k_{<A>n</A>-1})</M> such that <M>\{0,k_1<A>n</A>+1, k_2<A>n</A>+2, \dots, k_{<A>n</A>-1}<A>n</A>-1\}</M> is the Apéry set of <A>I</A> with respect to <A>n</A>. See <Cite Key="ASICMNS"></Cite>
+ 					Computes a tuple <M>(k_1,\dots,k_{<A>n</A>-1})</M> such that <M>\{0,k_1<A>n</A>+1, k_2<A>n</A>+2, \dots, k_{<A>n</A>-1}<A>n</A>-1\}</M> is the Apéry set of <A>I</A> with respect to <A>n</A>. See <Cite Key="ASICMNS"></Cite>
 
                        <Example><![CDATA[
 gap> s:=NumericalSemigroup(6,17,19,21);;
@@ -1277,7 +1277,7 @@ In this section we document the functions implemented by K. Stokes related to pa
 
     <A>p</A> is the list of integers that are the coefficients of a pattern. <P/>
 
-    Returns <C>true</C> or <C>false</C> depending if the pattern is admissible or not  (see <Cite Key="BA-GS"></Cite>).
+    Returns <C>true</C> or <C>false</C> depending on whether the pattern is admissible or not  (see <Cite Key="BA-GS"></Cite>).
 
     <Example><![CDATA[
 gap> IsAdmissiblePattern([1,1,-1]);
@@ -1295,7 +1295,7 @@ false
 
     <A>p</A> is the list of integers that are the coefficients of a pattern. <P/>
 
-    Returns <C>true</C> or <C>false</C> depending if the pattern is strongly admissible or not  (see <Cite Key="BA-GS"></Cite>).
+    Returns <C>true</C> or <C>false</C> depending on whether the pattern is strongly admissible or not  (see <Cite Key="BA-GS"></Cite>).
 
     <Example><![CDATA[
 gap> IsAdmissiblePattern([1,-1]);

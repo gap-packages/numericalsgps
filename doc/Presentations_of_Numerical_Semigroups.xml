@@ -2,7 +2,7 @@
 <Section>
   <Heading>Presentations of Numerical Semigroups</Heading>
 
-  In this section we provide a way to compute minimal presentations of a numerical semigroup. These presentations are constructed from some special elelements in the semigroup (Betti elemenents) whose associated graphs are nonconnected. A generalization of these graphs are the simplicial complexes called shaded sets of an element.<P/>
+  In this section we provide a way to compute minimal presentations of a numerical semigroup. These presentations are constructed from some special elements in the semigroup (Betti elements) whose associated graphs are nonconnected. A generalization of these graphs are the simplicial complexes called shaded sets of an element.<P/>
 
   If the variable <A>NumSgpsUseEliminationForMinimalPresentations</A> is set to true, then minimal presentations are computed via binomial ideals and elimination.
 
@@ -160,9 +160,9 @@ gap> ShadedSetOfElementInNumericalSemigroup(10,s);
 <Section>
 <Heading>Binomial ideals associated to numerical semigroups</Heading>
 
-Let <M>S</M> be a numerical semigroup, and let <M>K</M> be a field. Let <M>\{n_1,\dots,n_e\}</M> be a set of minimal generators of <M>S</M>, and let <M>K[x_1,\dots,x_e]</M> be the ring of polynomial in the indeterminates <M>x_1,\dots,x_e</M> and with coefficients in <M>K</M>. Let <M>K[t]</M> be the ring of polynomials in <M>t</M> with coefficients in <M>K</M>.<P/>
+Let <M>S</M> be a numerical semigroup, and let <M>K</M> be a field. Let <M>\{n_1,\dots,n_e\}</M> be a set of minimal generators of <M>S</M>, and let <M>K[x_1,\dots,x_e]</M> be the ring of polynomials in the indeterminates <M>x_1,\dots,x_e</M> and with coefficients in <M>K</M>. Let <M>K[t]</M> be the ring of polynomials in <M>t</M> with coefficients in <M>K</M>.<P/>
 
-Let <M>\varphi: K[x_1,\dots,x_e] \to K[t]</M> be the ring homomorphism determined by <M>\varphi(x_i)=t^{n_i}</M> for all <M>i</M>. The image of this morphism is usually known as the <E>semigroup ring associated</E> to <M>S</M>. The kernel is the <E>(binomial) ideal associated</E> to <M>S</M>. According to <Cite Key="MR0269762"></Cite>, from the exponents of the binomials in this ideal we can recover a presentation of <M>S</M> and viceversa.
+Let <M>\varphi: K[x_1,\dots,x_e] \to K[t]</M> be the ring homomorphism determined by <M>\varphi(x_i)=t^{n_i}</M> for all <M>i</M>. The image of this morphism is usually known as the <E>semigroup ring associated</E> to <M>S</M>. The kernel is the <E>(binomial) ideal associated</E> to <M>S</M>. According to <Cite Key="MR0269762"></Cite>, from the exponents of the binomials in this ideal we can recover a presentation of <M>S</M> and vice versa.
 
 <ManSection>
 <Oper Arg="[K,]S" Name="BinomialIdealOfNumericalSemigroup"></Oper>
@@ -198,7 +198,7 @@ gap> MinimalPresentation(s);
     <Description>
       <A>S</A> is a numerical semigroup.
       <P/>
-      The output is true if <A>S</A> has uniquely presented. The implementation is based on <Cite Key="GS-O"></Cite>.
+      The output is true if <A>S</A> is uniquely presented. The implementation is based on <Cite Key="GS-O"></Cite>.
       <Example><![CDATA[
 gap> s:=NumericalSemigroup(3,5,7);;
 gap> IsUniquelyPresented(s);

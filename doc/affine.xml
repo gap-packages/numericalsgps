@@ -63,7 +63,7 @@ gap> Length(Set([s1,s2,s3,s4,s5]));
           <P/>
           If <M>d</M> is empty, then there will be no equations in congruences.
           <P/>
-          As pointed at the beginning of the section, the equations <M>x+y\equiv 0\bmod 2,\ x-2y=0</M> will be represented as <M>A</M> equal to [[1,1],[1,-2]] and the moduli <M>d</M> equal to [2].
+          As pointed out at the beginning of the section, the equations <M>x+y\equiv 0\bmod 2,\ x-2y=0</M> will be represented as <M>A</M> equal to [[1,1],[1,-2]] and the moduli <M>d</M> equal to [2].
 		      <P/>
 		      In the second form, <C>String</C> must be <C>"equations"</C>.
 			<Example><![CDATA[
@@ -82,7 +82,7 @@ true
     <Description>
 		      <C>List</C> is a list of lists (a matrix) of integers that represents a set of inequalities.
           <P/>
-          Returns the (normal) affine semigroup of nonegative integer solutions of the system of inequalities <M>List\times X\ge 0</M>.
+          Returns the (normal) affine semigroup of nonnegative integer solutions of the system of inequalities <M>List\times X\ge 0</M>.
 		      <P/>
 		      In the second form, <C>String</C> must be <C>"inequalities"</C>.
 			<Example><![CDATA[
@@ -159,7 +159,7 @@ gap> s:=FiniteComplementIdealExtension([0,2],[1,1],[3,0]);
 <ManSection>
   <Attr Name="Gaps" Arg="S" Label="for affine semigroup"/>
   <Description>
-    <A>S</A> is an affine semigroup, the output is its set of gaps, if this set has finitely many elements. Otherwise the output is 'fail' and a warning is raised. The procedure is inspired in <Cite Key="C-F-U"/>
+    <A>S</A> is an affine semigroup, the output is its set of gaps, if this set has finitely many elements. Otherwise the output is 'fail' and a warning is raised. The procedure is inspired by <Cite Key="C-F-U"/>
     <P/>
     <Example><![CDATA[
 gap> a:=AffineSemigroup([[1,0,0,0],[3,1,0,0],[1,2,0,0],[0,0,1,0],
@@ -179,7 +179,7 @@ fail
 <ManSection>
   <Attr Name="Genus" Arg="S" Label="for affine semigroup"/>
   <Description>
-    <A>S</A> is an affine semigroup, the output is the cardinality of its set of gaps, if this set is finite. Otherwise the output is 'infinite'. The procedure is inspired in <Cite Key="C-F-U"/>
+    <A>S</A> is an affine semigroup, the output is the cardinality of its set of gaps, if this set is finite. Otherwise the output is 'infinite'. The procedure is inspired by <Cite Key="C-F-U"/>
     <P/>
     <Example><![CDATA[
 gap> a:=AffineSemigroup([[1,0,0,0],[3,1,0,0],[1,2,0,0],[0,0,1,0],
@@ -271,7 +271,7 @@ gap> a:=AffineSemigroup([[1,0],[0,1],[1,1]]);
 <ManSection>
     <Func Arg="n, S" Name="RemoveMinimalGeneratorFromAffineSemigroup"></Func>
     <Description>
-        <A>S</A> is an affine semigroup and <A>n</A> is one if its minimal
+        <A>S</A> is an affine semigroup and <A>n</A> is one of its minimal
         generators.
         <P/>
         
@@ -291,7 +291,7 @@ gap> b:=RemoveMinimalGeneratorFromAffineSemigroup([2,0],a);Generators(b);
 <ManSection>
     <Func Arg="g, S" Name="AddSpecialGapOfAffineSemigroup"></Func>
     <Description>
-        <A>S</A> is an  semigroup and <A>g</A> is a special gap of <A>S</A>.
+        <A>S</A> is a  semigroup and <A>g</A> is a special gap of <A>S</A>.
         
         <P/>
         
@@ -383,7 +383,7 @@ true
     Returns true if the vector is in the semigroup, and false otherwise.
 
     <P/>
-    If the semigroup is full and its equations are known (either because the semigroup was defined by equations, or because the user has called <C>IsFullAffineSemgiroup(a)</C> and the output was true), then membership is performed by evaluating <A>v</A> in the equations. The same holds for normal semigroups and its defining inequalities. If the set of gaps is finite and known, then membership is just checking that <A>v</A> has nonnegative integers and it is not in the set of gaps.
+    If the semigroup is full and its equations are known (either because the semigroup was defined by equations, or because the user has called <C>IsFullAffineSemgiroup(a)</C> and the output was true), then membership is performed by evaluating <A>v</A> in the equations. The same holds for normal semigroups and their defining inequalities. If the set of gaps is finite and known, then membership is just checking that <A>v</A> has nonnegative integers and it is not in the set of gaps.
                         <P/>
                         <A> v in a</A> can be used for short.
     <Example><![CDATA[
@@ -426,7 +426,7 @@ true
   <Description>
     <A>ls</A> is a list of lists of integers and <A>m</A> a list of integers. The elements of <A>ls</A> represent the rows of a matrix <M>A</M>.
     The output is a minimal generating system (Hilbert basis) of the set of nonnegative integer solutions of the system <M>Ax=0</M> where the <M>k</M> first equations are in the congruences modulo <A>m[i]</A>, with <M>k</M> the length of <A>m</A>. <P/>
-    If the package <C>NormalizInterface</C> has not been loaded, then Contejean-Devie algorithm is used <Cite Key="MR1283022"></Cite> instead (if this is the case, congruences are treated as in <Cite Key="R-GS"></Cite>).
+    If the package <C>NormalizInterface</C> has not been loaded, then the Contejean-Devie algorithm is used <Cite Key="MR1283022"></Cite> instead (if this is the case, congruences are treated as in <Cite Key="R-GS"></Cite>).
 
     <Example><![CDATA[
 gap> HilbertBasisOfSystemOfHomogeneousEquations([[1,0,1],[0,1,-1]],[2]);
@@ -435,7 +435,7 @@ gap> HilbertBasisOfSystemOfHomogeneousEquations([[1,0,1],[0,1,-1]],[2]);
   </Description>
 </ManSection>
 
-If <M>C</M> is a pointed cone (a cone in <M>\mathbb Q^k</M> not containing lines and <M>0\in C</M>), then <M>S=C\cap \mathbb N^k</M> is an affine semigroup (known as normal affine semigroup). So another way to give an affine semigroup is by a set of homogeneous inequalities, and we can represent these inequalities by its coefficients. If we put them in a matrix <M>S</M> can be defined as the set of nonnegative integer solutions to <M>Ax \ge 0</M>.
+If <M>C</M> is a pointed cone (a cone in <M>\mathbb Q^k</M> not containing lines and <M>0\in C</M>), then <M>S=C\cap \mathbb N^k</M> is an affine semigroup (known as normal affine semigroup). So another way to give an affine semigroup is by a set of homogeneous inequalities, and we can represent these inequalities by their coefficients. If we put them in a matrix <M>S</M> can be defined as the set of nonnegative integer solutions to <M>Ax \ge 0</M>.
 
 <ManSection>
   <Oper Arg="ls" Name="HilbertBasisOfSystemOfHomogeneousInequalities"></Oper>
@@ -443,7 +443,7 @@ If <M>C</M> is a pointed cone (a cone in <M>\mathbb Q^k</M> not containing lines
     <A>ls</A> is a list of lists of integers. The elements of <A>ls</A> represent the rows of a matrix <M>A</M>.
             The output is a minimal generating system (Hilbert basis) of the set of nonnegative integer solutions to  <M>Ax\ge 0</M>.
  <P/>
-    If the package <C>NormalizInterface</C> has not been loaded, then Contejean-Devie algorithm is used <Cite Key="MR1283022"></Cite> instead (the use of slack variables is described in <Cite Key="R-GS-GG-B"></Cite>).
+    If the package <C>NormalizInterface</C> has not been loaded, then the Contejean-Devie algorithm is used <Cite Key="MR1283022"></Cite> instead (the use of slack variables is described in <Cite Key="R-GS-GG-B"></Cite>).
 
             <Example><![CDATA[
 gap> HilbertBasisOfSystemOfHomogeneousInequalities([[2,-3],[0,1]]);
@@ -514,13 +514,13 @@ gap> Generators(last);
     Presentations of affine semigroups
   </Heading>
 
-  A <E>minimal presentation</E> of an affine semigroup is defined analogously as for numerical semigroups (see Chapter <Ref Chap="ch:min-pres"/>). We warn the user to take into account that minimal generators are stored in a set, and thus might be arranged in a different way to the initial input. If a presentation is needed with a certain arrangment in the set of generators, or some of the generators are not necessarily minimal, then <Ref Oper="GeneratorsOfKernelCongruence"/> is recommended.
+  A <E>minimal presentation</E> of an affine semigroup is defined analogously as for numerical semigroups (see Chapter <Ref Chap="ch:min-pres"/>). We warn the user to take into account that minimal generators are stored in a set, and thus might be arranged in a different way to the initial input. If a presentation is needed with a certain arrangement in the set of generators, or some of the generators are not necessarily minimal, then <Ref Oper="GeneratorsOfKernelCongruence"/> is recommended.
 
 
   <ManSection>
     <Oper Arg="M" Name="CircuitsOfKernelCongruence"></Oper>
     <Description>
-      <A>M</A> is matrix with nonnegative integer coefficients.
+      <A>M</A> is a matrix with nonnegative integer coefficients.
       The output is the set of circuits (pairs with minimal support) of the congruence <M>\{(x,y)\mid x<A>M</A>=y<A>M</A>\}</M>. The computation is performed by using Lemma 8.8 in <Cite Key="MR1394747"/>.
   <P/>
 
@@ -538,8 +538,8 @@ gap> MinimalPresentation(s);
   <ManSection>
     <Oper Arg="M" Name="PrimitiveRelationsOfKernelCongruence"></Oper>
     <Description>
-      <A>M</A> is matrix with nonnegative integer coefficients.
-      The output is the set of primitive relations  of the congruence <M>R=\{(x,y)\mid x<A>M</A>=y<A>M</A>\}</M>. A pair (relation) <M>(x,y)</M> in <M>R</M> is primitive if <M>x\neq y</M> and it cannot be expressed as a sumo of two nonzero pairs in <M>R</M>. 
+      <A>M</A> is a matrix with nonnegative integer coefficients.
+      The output is the set of primitive relations  of the congruence <M>R=\{(x,y)\mid x<A>M</A>=y<A>M</A>\}</M>. A pair (relation) <M>(x,y)</M> in <M>R</M> is primitive if <M>x\neq y</M> and it cannot be expressed as a sum of two nonzero pairs in <M>R</M>. 
   <P/>     
 
       <Example><![CDATA[
@@ -555,7 +555,7 @@ gap> PrimitiveRelationsOfKernelCongruence([[4],[6],[9]]);
   <ManSection>
     <Oper Arg="M" Name="GeneratorsOfKernelCongruence"></Oper>
     <Description>
-      <A>M</A> is matrix with nonnegative integer coefficients.
+      <A>M</A> is a matrix with nonnegative integer coefficients.
       The output is a system of generators of the congruence <M>\{(x,y)\mid x<A>M</A>=y<A>M</A>\}</M>.
   <P/>
   The main difference with <Ref Func="MinimalPresentationOfAffineSemigroup"/> is that the matrix <A>M</A> can have repeated rows and these are not treated as a set.
@@ -571,7 +571,7 @@ gap> GeneratorsOfKernelCongruence(M);
   <ManSection>
     <Oper Arg="M, Ord" Name="CanonicalBasisOfKernelCongruence"></Oper>
     <Description>
-      <A>M</A> is matrix with nonnegative integer coefficients, <A>Ord</A> a term ordering.
+      <A>M</A> is a matrix with nonnegative integer coefficients, <A>Ord</A> a term ordering.
       The output is a canonical basis of the congruence <M>\{(x,y)\mid x<A>M</A>=y<A>M</A>\}</M> (see <Cite Key="RGS99"></Cite>). This corresponds with the exponents of the Gröbner basis of the kernel ideal of the morphism <M>x_i\mapsto Y^{m_i}</M>, with <M>m_i</M> the <M>i</M>th row of <M>M</M>.
   <P/>
     Accepted term orderings are lexicographic (<C>MonomialLexOrdering()</C>), graded lexicographic (<A>MonomialGrlexOrdering()</A>) and reversed graded lexicographic (<A>MonomialGrevlexOrdering()</A>).
@@ -596,7 +596,7 @@ gap> CanonicalBasisOfKernelCongruence(M,MonomialGrevlexOrdering());
   <ManSection>
     <Oper Arg="M" Name="GraverBasis"></Oper>
     <Description>
-      <A>M</A> is matrix with  integer coefficients.
+      <A>M</A> is a matrix with  integer coefficients.
       The output is a Graver basis for <A>M</A>.
     <Example><![CDATA[
 gap> gr:=GraverBasis([[3,5,7]]);
@@ -711,9 +711,9 @@ gap> DegreesOfPrimitiveElementsOfAffineSemigroup(a);
     <Oper Arg="v, ls" Name="FactorizationsVectorWRTList"></Oper>
     <Description>
       <A>v</A> is a list of nonnegative integers and <A>ls</A> is a list of lists of nonnegative integers.
-      The output is set of factorizations of <A>v</A> in terms of the elements of <A>ls</A>.
+      The output is the set of factorizations of <A>v</A> in terms of the elements of <A>ls</A>.
   <P/>
-  If no extra package is loaded, then factorizations are computed recursively; and thus slowly. If <C>NormalizInterface</C> is loaded, then a system of equations is solved with Normaliz, and the performance is much better. If <C>4ti2Interface</C> is loaded instead, then factorizations are calculated using <C>zsolve</C> command of <C>4ti2</C>.
+  If no extra package is loaded, then factorizations are computed recursively; and thus slowly. If <C>NormalizInterface</C> is loaded, then a system of equations is solved with Normaliz, and the performance is much better. If <C>4ti2Interface</C> is loaded instead, then factorizations are calculated using the <C>zsolve</C> command of <C>4ti2</C>.
 
       <Example><![CDATA[
 gap> FactorizationsVectorWRTList([5,5],[[2,0],[0,2],[1,1]]);
@@ -727,7 +727,7 @@ gap> FactorizationsVectorWRTList([5,5],[[2,0],[0,2],[1,1]]);
     <Oper Arg="a, v" Name="Factorizations"></Oper>
     <Description>
       <A>v</A> is a list of nonnegative integers and <A>a</A> is an affine semigroup. 
-      The output is set of factorizations of <A>v</A> in terms of the minimal generators of of <A>a</A>.
+      The output is the set of factorizations of <A>v</A> in terms of the minimal generators of <A>a</A>.
   <P/>
       <Example><![CDATA[
 gap> a:=AffineSemigroup([[2,0],[0,2],[1,1]]);
@@ -790,7 +790,7 @@ gap> ElasticityOfAffineSemigroup(a);
 
   <Description>
     <A>a</A> is an affine semigroup.
-            The output is the Delta set of <A>a</A> (defined as for numerical semigroups). The the procedure used is explained in <Cite Key="GSONW"></Cite>.
+            The output is the Delta set of <A>a</A> (defined as for numerical semigroups). The procedure used is explained in <Cite Key="GSONW"></Cite>.
 <Example><![CDATA[
 gap> a:=AffineSemigroup([2,0],[0,2],[1,1]);;
 gap> DeltaSet(a);
@@ -1038,7 +1038,7 @@ true
       <Func Arg="l, I" Name="BelongsToIdealOfAffineSemigroup"></Func>
       <Oper Name="\in" Arg="l, I" Label="membership test in ideal of affine semigroup"/>
       <Description>
-          <A>I</A> is an ideal of an affine semigroup, <A>l</A> is list of integers.
+          <A>I</A> is an ideal of an affine semigroup, <A>l</A> is a list of integers.
           The output is <C>true</C> if <A>l</A> belongs to <A>I</A>.
 
           <P/>

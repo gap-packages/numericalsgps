@@ -162,7 +162,7 @@ gap> Length(NumericalSemigroupsWithMaxPrimitivePC(15));
                         <A>g</A> is a nonnegative integer. The output is the set of numerical semigroups
                         with genus <A>g</A>.
 
-			If the user just wants to use some numerical semigroup with a given genus pseudo-randomly choosen, he is probably looking for the function <Ref Func="RandomNumericalSemigroupWithGenus" />.
+			If the user just wants to use some numerical semigroup with a given genus pseudo-randomly chosen, he is probably looking for the function <Ref Func="RandomNumericalSemigroupWithGenus" />.
                         <Example><![CDATA[
 gap> NumericalSemigroupsWithGenus(5);
 [ <Numerical semigroup with 6 generators>, 
@@ -221,7 +221,7 @@ forced_elts is contained in <M>S</M> for any numerical semigroup <M>S</M> such t
 </Item></List>
 </Item></List>
 </Item><Item>
-"fail" in case it is found some condition that fails.  
+"fail" in case some condition that fails is found.  
 </Item></List>
                         <Example><![CDATA[
 gap> pf := [ 58, 64, 75 ];

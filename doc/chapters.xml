@@ -17,7 +17,7 @@
             <Heading>
                 Basic operations with numerical semigroups
             </Heading>
-            This chapter describes some basic functions to deal with notable elements in a numerical semigroup. A section including functions to test Wilf's conjecture is also included in this chapter. We provide some functions that allow to treat a numerical semigroup as a list, and thus easy the task to access to its elements.
+            This chapter describes some basic functions to deal with notable elements in a numerical semigroup. A section including functions to test Wilf's conjecture is also included in this chapter. We provide some functions that allow one to treat a numerical semigroup as a list, and thus ease the task of accessing its elements.
 
 <#Include SYSTEM "The_definitions.xml">
 <#Include SYSTEM "Wilf.xml">
@@ -106,7 +106,7 @@
         <M>I=\{i_1,\ldots,i_k\}+S=\bigcup_{n=1}^k i_n+S</M> is an ideal relative to <M>S</M>,
         and <M>\{i_1,\ldots, i_k\}</M> is a system of generators of <M>I</M>. A system of generators
         <M>M</M> is minimal if no proper subset of <M>M</M> generates the same ideal.
-        Usually, ideals are specified by means of its generators and the ambient numerical
+        Usually, ideals are specified by means of their generators and the ambient numerical
         semigroup to which they are ideals (for more information see for instance
         <Cite Key="BDF97"></Cite>).
 
@@ -209,7 +209,7 @@
 		Order induced by a numerical semigroup
 	</Heading>
 
-    Every numerical semigroup <M>S</M> induces an order on the set of integers: <M>a \leq_S b</M> if <M>b - a \in S</M>. The fact that <M>\le_S</M> is a (partial) order follows from the fact that <M>S</M> is cancellative and reduced (the only unit is zero) monoid. 
+    Every numerical semigroup <M>S</M> induces an order on the set of integers: <M>a \leq_S b</M> if <M>b - a \in S</M>. The fact that <M>\le_S</M> is a (partial) order follows from the fact that <M>S</M> is a cancellative and reduced (the only unit is zero) monoid. 
 
 	<#Include SYSTEM "order.xml">
 
@@ -225,7 +225,7 @@
 
     Up to isomorphism any affine semigroup can be viewed as a finitely generated submonoid of <M>\mathbb N^k</M> for some positive integer <M>k</M>. Thus affine semigroups are a natural generalization of numerical semigroups.
     <P/>
-    Some of the functions in this chapter may work considerably faster when some external package is installed and its use is allowed. When this is the case, it is referred in the function documentation. We refer the user to Chapter <Ref Chap="ch:external"/> for details on the use of external packages.
+    Some of the functions in this chapter may work considerably faster when some external package is installed and its use is allowed. When this is the case, it is referred to in the function documentation. We refer the user to Chapter <Ref Chap="ch:external"/> for details on the use of external packages.
 
 	<#Include SYSTEM "affine.xml">
 

@@ -11,7 +11,7 @@
                 <ManSection>
                     <Func Arg="n, S" Name="RemoveMinimalGeneratorFromNumericalSemigroup"></Func>
                     <Description>
-                        <A>S</A> is a numerical semigroup and <A>n</A> is one if its minimal
+                        <A>S</A> is a numerical semigroup and <A>n</A> is one of its minimal
                         generators.
                         <P/>
                         
