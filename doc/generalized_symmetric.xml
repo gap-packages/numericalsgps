@@ -51,7 +51,7 @@ false
     <Oper Arg="s" Name="NearlyGorensteinVectors"></Oper>
     <Description>
         <A>s</A> is a numerical semigroup.  
-        The output is a lists of lists (making the cartesian product of them yields all possible NG-vectors). If <M>n_i</M> is the ith 
+        The output is a list of lists (making the cartesian product of them yields all possible NG-vectors). If <M>n_i</M> is the ith 
         generator of <A>s</A>, in the ith position of the list it returns all pseudo-Frobenius numbers <M>f</M> of <A>s</A> such that 
         <M>n_i+f-f'</M> is in <A>s</A> for all <M>f</M> a pseudo-Frobenius number of <A>s</A>, <Cite Key="nearly-almost"></Cite>.
         <Example><![CDATA[

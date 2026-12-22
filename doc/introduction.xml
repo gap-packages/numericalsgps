@@ -20,7 +20,7 @@ if no proper subset of <M>A</M> is a system of generators of <M>S</M>.
 
 <P/>
 
-Every numerical semigroup has a unique minimal system of generators. This is a data that 
+Every numerical semigroup has a unique minimal system of generators. This is data that 
 can be used in order to uniquely define a numerical semigroup. Observe that since the complement 
 of a numerical semigroup in the set of nonnegative integers is finite, this implies that the 
 greatest common divisor of the elements of a numerical semigroup is 1, and the same condition 
@@ -38,7 +38,7 @@ Ap}(S,s)=\{ w(0),w(1),\ldots, w(s-1)\}</M> is called the <Label Name="zl1" /><E>
 congruent with <M>i</M> modulo <M>s</M> belongs to <M>S</M> if and only if 
 <M>w(i)\leq x</M>. Thus the pair <M>(s,{\rm Ap}(S,s))</M> fully determines the 
 numerical semigroup <M>S</M> (and can be used to easily solve the membership 
-problem to <M>S</M>). This set is in fact one of the most powerfull tools 
+problem to <M>S</M>). This set is in fact one of the most powerful tools 
 known for numerical semigroups, and it is used almost everywhere in the 
 computation of components and invariants associated to a numerical semigroup. 
 Usually the element <M>s</M> is taken to be the multiplicity, since in this 
@@ -92,7 +92,7 @@ or <M>f-x\in S</M>. The set of irreducible numerical semigroups with even
 Frobenius number is precisely the set of pseudo-symmetric numerical 
 semigroups. These two classes of numerical semigroups have been widely studied 
 in the literature due to their nice applications in Algebraic Geometry. This 
-is probably one of the main reasons that made people turn their attention on 
+is probably one of the main reasons that made people turn their attention to 
 numerical semigroups again in the last decades. Symmetric numerical semigroups 
 can be also characterized as those with type one, and pseudo-symmetric 
 numerical semigroups are those numerical semigroups with type two and such 
@@ -101,7 +101,7 @@ number divided by two.
 
 <P/>
 
-Another class of numerical semigroups that catched the attention of researchers working on 
+Another class of numerical semigroups that caught the attention of researchers working on 
 Algebraic Geometry and Commutative Ring Theory is the class of numerical semigroups with  maximal 
 embedding dimension. The <E>embedding dimension</E> of a numerical semigroup is the cardinality 
 of its minimal system of generators. It can be shown that the embedding dimension is at most the 

@@ -13,7 +13,7 @@
 - Added NormalizedIdeals for a numerical semigroup
 - Added KunzCoordinates for an ideal of a numerical semigroup (and optionally an element in the ambient semigroup)
 - Added RemoveMinimalGeneratorFromIdeal
-- Added AsNumericalSemigroup for idemopotent ideals of numerical semigroups
+- Added AsNumericalSemigroup for idempotent ideals of numerical semigroups
 - Added IsStable for ideals of numerical semigroups
 - Improved DotBinaryRelation
 - Added numerical set category
@@ -31,7 +31,7 @@
 - Union of numerical semigroups is a numerical set
 - Integer partitions associated to numerical sets and numerical semigroups
 - Numerical sets associated to integer partitions
-- Hook lenghts associated to integer partitions of numerical sets and semigroups
+- Hook lengths associated to integer partitions of numerical sets and semigroups
 - Dual of a numerical set (and numerical semigroup)
 - Bonded, cojoint and end to end sum of numerical sets
 - Ferrers diagram of (the integer partition associated to a) numerical set or semigroup
@@ -42,7 +42,7 @@
 - Added posets associated to numerical semigroups (PosetNS)
 - Added MinimalElements and MaximalElements for posets associated to numerical semigroups
 - Added Upset and Downset for posets associated to numerical semigroups
-- Anitichains for posets, which is a synonym of AntichainsOfNumericalSemigroup
+- Antichains for posets, which is a synonym of AntichainsOfNumericalSemigroup
 - HasseDiagram for posets associated to numerical semigroups as synonym of HasseDiagramOfNumericalSemigroup
 
 ## 1.4.0 (2024-08-30)
@@ -74,7 +74,7 @@
 - Addeed NearlyGorensteinVectors
 - Added CircuitsOfKernelCongruence, PrimitiveRelationsOfKernelCongruence, IsMinimalRelationOfNumericalSemigroup, AllMinimalRelationsOfNumericalSemigroup
 - Added IsAlmostCanonicalIdeal, IsNearlyGorenstein, IsGeneralizedAlmostSymmetric, IsHomogeneousNumericalSemigroup, AsNumericalDuplication, DilatationOfNumericalSemigroup, RFMatrices (by Francesco Strazzanti)
-- Added new section in the chapter of factorizationas, and moved IsMpure and IsPure to this new section
+- Added new section in the chapter of factorizations, and moved IsMpure and IsPure to this new section
 - Added PseudoFrobenius, Type and FrobeniusNumber for an ideal of a numerical semigroup
 - Added IsComplementOfIntegralIdeal and IdealByDivisorClosedSet
 - ViewString for affine semigroups now considers singular in a single generator or minimal generator
@@ -84,7 +84,7 @@
 ## 1.2.2 (2020-03-03)
 
 - Bug fix for DivisorsOfElementInNumericalSemigroup(0,s).
-- Bug fix in proportionally modular affine semigroups of dimenstion two
+- Bug fix in proportionally modular affine semigroups of dimension two
 - Added IsSubset for ideals of numerical semigroups
 - Disabled GradedModules
 
@@ -104,7 +104,7 @@
 - Great improvement of the critical functions 'AperyList' (thanks Chris O'Neill) and 'SmallElements': this led to a considerable speedup of numerous functions in the package.
 - Added several shortnames.
 - Globally profound revision of the manual.
-- Several functions marked as obsolet and finally removed.
+- Several functions marked as obsolete and finally removed.
 
 
 ### 1.1.11 -> 1.1.11 dev
@@ -171,7 +171,7 @@
 
 ## 1.1.4 (2017-09-19)
 
-- Removed SuggestedOtherPackages (some are incompatible, and other require special installation that might produce errors for unexperienced users)
+- Removed SuggestedOtherPackages (some are incompatible, and others require special installation that might produce errors for unexperienced users)
 
 ## 1.1.3 (2017-09-18)
 
@@ -183,7 +183,7 @@
 
 ## 1.1.1 (2017-09-10)
 
-- Inequalities was used in MatricesForHomalg as an operation, and so we turned it an operation; the corresponding attribute is AffineSemigroupInequalities
+- Inequalities was used in MatricesForHomalg as an operation, and so we turned it into an operation; the corresponding attribute is AffineSemigroupInequalities
 - removed all methods in singular using SingularLibrary (this was producing unexpected issues if the required software for the singular libraries was not well installed)
 - Removed [0,..,0] from GraverBasis in some methods (and thus in the testify)
 - Fixed issue with GeneratorsOfKernelCongruence and MinimalPresentationOfAffineSemigroup when it was empty (singular method)
@@ -192,16 +192,16 @@
 
 - Contributors updated
 - Added FengRao numbers and distances
-- Added rth element of a numerical semigroup and divisors of an elemenet
+- Added rth element of a numerical semigroup and divisors of an element
 - Moved to GitHub
-- Now PackageInfo gathers collaborators: authors that are neither authors nor mantainers
+- Now PackageInfo gathers collaborators: authors that are neither authors nor maintainers
 - Minor corrections in the manual
 - Improved membership method for numericalsemigroups for the case generators are known; bounds for the conductor are now used
 - GeneratorsKhalerDifferentials -> GeneratorsKahlerDifferentials
-- SmallElements now return small elements as a set (better performance for membership, maxima and minima)
+- SmallElements now returns small elements as a set (better performance for membership, maxima and minima)
 - *gapdays in Siegen*
 - Added GeneratorsKhalerDifferentials
-- Added ModuleGenerators_Global (computes a basis an ideal of a polynomial algebra in one variable)
+- Added ModuleGenerators_Global (computes a basis of an ideal of a polynomial algebra in one variable)
 - Cleaning the code of MinimalGeneratingSystemOfNumericalSemigroup (Alfredo Sánchez-R. Navarro pointed out that the code was hard to understand) and making it faster
 - Cleaning the code of RepresentsSmallElementsOfNumericalSemigroup and making it faster
 - Added RatliffRushNumberOfIdealOfNumericalSemigroup, AsymptoticRatliffRushNumberOfIdealOfNumericalSemigroup, RatliffRushClosureOfIdealOfNumericalSemigroup
@@ -228,7 +228,7 @@
 - Added MinimalGenerators and Generators for affine semigroups
 - Allowed a second argument in AperyList (an integer) and then AperyListOfNumericalSemigroupWRTElement or AperyListOfNumericalSemigroupWRTInteger is called depending on the membership of the integer to the semigroup
 - NumericalSegrmioupByMinimalGenerators and NumericalSegrmioupByMinimalGeneratorsNC will be deprecated, and so are now undocumented
-- New function MultiplicitySequenceOfNumericalSemigroup; also LipmanSemigroup is synonym of BlowUpOfNumericalSemigroup
+- New function MultiplicitySequenceOfNumericalSemigroup; also LipmanSemigroup is a synonym of BlowUpOfNumericalSemigroup
 - New function HolesOfNumericalSemigroup
 - Added tools to deal with good semigroups in N^2 (membership, minimal good systems of generators, Arf closure, Arf test..) and good ideals
 - Added KunzCoordinatesOfNumericalSemigroup and KunzPolytope
@@ -268,8 +268,8 @@
 - Added GeneratorsOfKernelCongruence.
 - Primitive elements of affine semigroups via Lawrence lifting (if normaliz or 4ti2 are not used) are now done via GeneratorsOfKernelCongruence instead of MinimalPresentationOfAffineSemigroup, since in this setting the generators of the kernel congruence are already a minimal presentation.
 - Fixed bug in the definition of proportionally modular semigroups (affected the case a < c (in this case it should return the entire N) -- )
-- The function AperyListOfNumericalSemigroup has been added. It has only a numerical semigroup as argument and does the same than AperyListOfNumericalSemigroupWRTElement when considered relative to the multiplicity (which is, by far, the most important case).
-- The components of the objects "NumericalSemigroup" and "IdealOfNumericalSemigroup" became attributes. All "!." used either to access the components and to assign new values to them have been changed accordingly. It affected various files.
+- The function AperyListOfNumericalSemigroup has been added. It has only a numerical semigroup as argument and does the same as AperyListOfNumericalSemigroupWRTElement when considered relative to the multiplicity (which is, by far, the most important case).
+- The components of the objects "NumericalSemigroup" and "IdealOfNumericalSemigroup" became attributes. All "!." used either to access the components or to assign new values to them have been changed accordingly. It affected various files.
 - ReducedSetOfGeneratorsOfNumericalSemigroup became just a synonym of MinimalGeneratingSystemOfNumericalSemigroup, since this function is now reasonably fast and the former one was not significantly used. The name was kept for compatibility with code produced for previous versions.
 - GeneratorsOfNumericalSemigroupNC became a synonym of GeneratorsOfNumericalSemigroup. The former one had no interest. The name was kept for compatibility with code produced for previous versions.
 - Small bug with InfoLevel 0 corrected.
@@ -286,12 +286,12 @@
 - Added Moebius function associated to the poset defined by a numerical semigroup.
 - Added functions for cyclotomic numerical semigroups.
 - Added functions for semigroup of values of curves parametrized by polynomials (also local version; series) and planar curves with a single place at infinity (approximate roots).
-- MinimalGeneratingSystem is new function that admits both ideals and numerical semigroups (calling then the corresponding MinimalGeneratingSystem...).
+- MinimalGeneratingSystem is a new function that admits both ideals and numerical semigroups (calling then the corresponding MinimalGeneratingSystem...).
 - Added LFormsOfNumericalSemigroup.
 - Added alternate catenary degrees: monotone, adjacent, equal, homogeneous.
 - Added a new chapter for affine semigroups with functions designed for them (see manual).
 - AsAffineSemigroup lets you see a numerical semigroup as an affine semigroup; whence use functions for affine semigroups with it.
-- Interaction with 4ti2Interface, NormalizInterface, singular, SingularInterface and GradedModules. Methods implemented depending if these packages have been loaded.
+- Interaction with 4ti2Interface, NormalizInterface, singular, SingularInterface and GradedModules. Methods implemented depending on whether these packages have been loaded.
 - Now InfoNumSgps is used in more functions.
 
 ## 0.980 (2013-06-17)

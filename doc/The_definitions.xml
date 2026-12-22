@@ -154,7 +154,7 @@ gap> FirstElementsOfNumericalSemigroup(10,NumericalSemigroup(3,5,7));
 				<ManSection>
 					<Func Name="ElementsUpTo" Arg="NS, b"></Func>
 					<Description>
-						<A>NS</A> is a numerical semigroup, <A>b</A> a positve integer. It returns the set of
+						<A>NS</A> is a numerical semigroup, <A>b</A> a positive integer. It returns the set of
 						elements of <A>NS</A> up to <A>b</A>.
 						<Example><![CDATA[
 gap> ns := NumericalSemigroup(5,7);;
@@ -198,7 +198,7 @@ gap> S{[1..5]};
 				<ManSection>
 					<Oper Arg="S,r"  Name="NextElementOfNumericalSemigroup"/>
 					<Description>
-						 <A>S</A> is a numerical semigroup and <A>r</A> is an integer. It returns the returns the 
+						 <A>S</A> is a numerical semigroup and <A>r</A> is an integer. It returns the 
                          least integer greater than <A>r</A> belonging to <A>S</A>.
 						<Example><![CDATA[
 gap> S := NumericalSemigroup(7,8,17);;
@@ -572,7 +572,7 @@ gap> DesertsOfNumericalSemigroup(s);
     <Prop Arg="NS" Name="IsOrdinaryNumericalSemigroup"></Prop>
     <Description>
       <A>NS</A> is a numerical semigroup.
-      Dectects if the semigroup is ordinary, that is, with less than two deserts.
+      Detects if the semigroup is ordinary, that is, with less than two deserts.
   <P/>
     This filter implies <Ref Func="IsAcuteNumericalSemigroup"/>.
       <Example><![CDATA[
@@ -588,7 +588,7 @@ false
     <Prop Arg="NS" Name="IsAcuteNumericalSemigroup"></Prop>
     <Description>
       <A>NS</A> is a numerical semigroup.
-      Dectects if the semigroup is acute, that is, it is either ordinary or its last desert (the one with the Frobenius number) has less elements than the preceding one (<Cite Key="Br-acute"></Cite>).
+      Detects if the semigroup is acute, that is, it is either ordinary or its last desert (the one with the Frobenius number) has less elements than the preceding one (<Cite Key="Br-acute"></Cite>).
   <P/>
 
       <Example><![CDATA[
@@ -604,7 +604,7 @@ true
                     <Attr Name="HolesOfNumericalSemigroup" Arg="S"/>
                     <Description>
                         <C>S</C>
-                        is a numerical semigroup. Returns the set of gaps <M>x</M> of <C>S</C> such that <M>F(S)-x</M> is also a gap, where <M>F(S)</M> stands for the Frobenius number of <C>S</C>. See See <Cite Key="NSGSC"></Cite>.
+                        is a numerical semigroup. Returns the set of gaps <M>x</M> of <C>S</C> such that <M>F(S)-x</M> is also a gap, where <M>F(S)</M> stands for the Frobenius number of <C>S</C>. See <Cite Key="NSGSC"></Cite>.
                         <Example><![CDATA[
 gap> s:=NumericalSemigroup(3,5);;
 gap> Holes(s);
@@ -622,7 +622,7 @@ gap> HolesOfNumericalSemigroup(s);
 		      <C>S</C> is a numerical semigroup and <C>p,q</C> are two coprime elements in <C>S</C>.
 		      <P/>In this setting <C>S</C> is an oversemigroup of <M>\langle p,q\rangle</M>, and consequently every gap of <C>S</C> is a gap of <M>\langle p,q\rangle</M>. If <M>c</M> is the conductor of <M>\langle p,q\rangle</M>, then every gap <M>g</M> of <M>\langle p,q\rangle</M> can be written uniquely as <M>g=c-1-(ap+bp)</M> for some nonnegative integers <M>a,b</M>. We say that <M>(a,b)</M> are the coordinates associated to <M>g</M>.
 
-		      <P/> The output is a path in <M>\mathbb{N}^2</M> so that is between the coordinates of the gaps of <M>\langle p,q\rangle</M> and the line <M>ax + by = c-1</M>. See <Cite Key="K-W"></Cite>.
+		      <P/> The output is a path in <M>\mathbb{N}^2</M> so that it is between the coordinates of the gaps of <M>\langle p,q\rangle</M> and the line <M>ax + by = c-1</M>. See <Cite Key="K-W"></Cite>.
                         <Example><![CDATA[
 gap> s:=NumericalSemigroup(16,17,71,72);;
 gap> LatticePathAssociatedToNumericalSemigroup(s,16,17);

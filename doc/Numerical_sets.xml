@@ -130,7 +130,7 @@ true
 <ManSection>
   <Oper Arg="ns,r"  Name="\[ \]" Label="for numerical sets"/>
   <Description>
-      <A>ns</A> is an a numerical set and <A>r</A> is a positive integer. 
+      <A>ns</A> is a numerical set and <A>r</A> is a positive integer. 
                   It returns the <A>r</A>-th element of <A>ns</A>.
     <Example><![CDATA[
 gap> s:=NumericalSetBySmallElements([0,2,5,6,9]);;
@@ -164,7 +164,7 @@ gap> SmallElements(s);
 <ManSection>
   <Oper Arg="ns,r,[f]"  Name="Position" Label="for numerical sets"/>
   <Description>
-      <A>ns</A> is an a numerical set, <A>r</A> is an object, and <A>f</A> is an index; it works exactly as <A>Position</A> for lists considering <A>ns</A> as an infinite list of integers. 
+      <A>ns</A> is a numerical set, <A>r</A> is an object, and <A>f</A> is an index; it works exactly as <A>Position</A> for lists considering <A>ns</A> as an infinite list of integers. 
     <Example><![CDATA[
 gap> s:=NumericalSetBySmallElements([0,3,5]);;
 gap> Position(s,-3);
@@ -180,7 +180,7 @@ fail
 <ManSection>
   <Oper Arg="ns,r"  Name="Positions" Label="for numerical sets"/>
   <Description>
-      <A>ns</A> is an a numerical set and <A>r</A> is an object; it works exactly as <A>Positions</A> for lists considering <A>ns</A> as an infinite list of integers. 
+      <A>ns</A> is a numerical set and <A>r</A> is an object; it works exactly as <A>Positions</A> for lists considering <A>ns</A> as an infinite list of integers. 
     <Example><![CDATA[
 gap> s:=NumericalSetBySmallElements([0,3,5]);;
 gap> Positions(s,2);
@@ -287,7 +287,7 @@ gap> SmallElements(s+t);
 <ManSection>
   <Attr Name="SmallElements" Arg="S" Label="for numerical sets"/>
   <Description>
-      <A>S</A> is numerical set.
+      <A>S</A> is a numerical set.
       The output is the set of small elements of <A>S</A>.
 
                         <Example><![CDATA[
@@ -301,8 +301,8 @@ gap> SmallElements(s);
 <ManSection>
   <Attr Name="Multiplicity" Arg="S" Label="for numerical sets"/>
   <Description>
-      <A>S</A> is numerical set.
-      The output is least positive integer in <A>S</A>.
+      <A>S</A> is a numerical set.
+      The output is the least positive integer in <A>S</A>.
 
                         <Example><![CDATA[
 gap> s:=NumericalSetByGaps([1,3,5]);;
@@ -316,7 +316,7 @@ gap> Multiplicity(s);
 <ManSection>
   <Attr Name="Gaps" Arg="S" Label="for numerical sets"/>
   <Description>
-      <A>S</A> is numerical set.
+      <A>S</A> is a numerical set.
       The output is the set of gaps of <A>S</A>.
 
                         <Example><![CDATA[
@@ -330,7 +330,7 @@ gap> Gaps(s);
 <ManSection>
   <Attr Name="Genus" Arg="S" Label="for numerical sets"/>
   <Description>
-      <A>S</A> is numerical set.
+      <A>S</A> is a numerical set.
       The output is the number of gaps of <A>S</A>.
 
                         <Example><![CDATA[
@@ -345,7 +345,7 @@ gap> Genus(s);
 <ManSection>
   <Attr Name="Conductor" Arg="S" Label="for numerical sets"/>
   <Description>
-      <A>S</A> is numerical set.
+      <A>S</A> is a numerical set.
       The output is the largest element in <A>SmallElements(S)</A>.
 
                         <Example><![CDATA[
@@ -413,7 +413,7 @@ gap> SmallElements(AtomMonoid(ns));
 <ManSection>
     <Oper Name="AssociatedNumericalSets" Arg="S"/>
     <Description>
-        <A>S</A> is a numerical semigroup. The output is the list of associated numerical sets of <A>S</A> (all numerical sets such that its atom monoid is <A>S</A>). The algorithm is baser on Algorithm 5.1 in <Cite Key="cklo2023"></Cite> and was implemented by Araitz Unanue Bidal.
+        <A>S</A> is a numerical semigroup. The output is the list of associated numerical sets of <A>S</A> (all numerical sets such that its atom monoid is <A>S</A>). The algorithm is based on Algorithm 5.1 in <Cite Key="cklo2023"></Cite> and was implemented by Araitz Unanue Bidal.
   
 <Example><![CDATA[
 gap> s:=NumericalSemigroup(17,20,27,19);;
@@ -495,7 +495,7 @@ gap> FerrersDiagram(s);
   <Func Arg="L" Name="NumericalSetByIntegerPartition"></Func>
   <Description>
       <A>L</A> is a list that is either empty or of non-increasing positive integers, and represents an integer partition. 
-      The output is numerical set associated to <A>L</A>. The algorithm used is the one described in <Cite Key="Mehmet2025"></Cite>.
+      The output is the numerical set associated to <A>L</A>. The algorithm used is the one described in <Cite Key="Mehmet2025"></Cite>.
 <Example><![CDATA[
 gap> SmallElements(NumericalSetByIntegerPartition([]));
 [ 0 ]

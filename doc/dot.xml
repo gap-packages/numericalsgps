@@ -26,7 +26,7 @@ digraph  NSGraph{rankdir = TB; edge[dir=back];
 ]]></Example>
 
     The argument <A>opt</A> is optional and must be a record. It may include general options regarding the graph, edges and nodes.
-    It may also include specific options for nodes (a function the depends on the node) or edges (a function in two variables
+    It may also include specific options for nodes (a function that depends on the node) or edges (a function in two variables
     to be applied to the nodes connected by the edge). The complete list of options is graph, edge, node (these are general),
     nodelabel, nodestyle, nodecolor, nodefillcolor, nodeshape, nodefontsize, nodefontcolor (these are for nodes),
     edgelabel, edgestyle, edgecolor, edgefontsize, edgefontcolor, arrowsize.   
@@ -304,7 +304,7 @@ And one with circo engine
 <ManSection>
   <Func Name="DotSplash" Arg="dots..."/>
   <Description>
-   Launches a browser and visualizes the dots diagrams provided as arguments. It outputs the html page displayed as a string, and prints the location of the temporary file that contains it.
+   Launches a browser and visualizes the dot diagrams provided as arguments. It outputs the html page displayed as a string, and prints the location of the temporary file that contains it.
   </Description>
 </ManSection>
 

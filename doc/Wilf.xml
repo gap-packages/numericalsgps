@@ -10,7 +10,7 @@
     <Attr Name="WilfNumberOfNumericalSemigroup" Arg="S"/>
     <Description>
       <C>S</C> 
-      is a numerical semigroup.  Let <M>c</M>, <M>e</M> and <M>l</M> be the conductor, embedding dimension and number of  elements smaller than <M>c</M> in <A>S</A>. Returns <M>e l-c</M>, which was conjetured by Wilf to be nonnegative.
+      is a numerical semigroup.  Let <M>c</M>, <M>e</M> and <M>l</M> be the conductor, embedding dimension and number of  elements smaller than <M>c</M> in <A>S</A>. Returns <M>e l-c</M>, which was conjectured by Wilf to be nonnegative.
       <Example><![CDATA[
 gap> s := NumericalSemigroup(13,25,37);;
 gap> WilfNumber(s);

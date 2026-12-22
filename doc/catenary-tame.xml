@@ -92,7 +92,7 @@ gap> RClassesOfSetOfFactorizations(last);
         <Description>
            <A>S</A> is a numerical semigroup.
 
-           The output is the number of LShapes associated to <A>S</A>. These are ways of arranging the set of factorizations of the elements in the Apéry set of the largest generator, so that if one factorization <M>x</M> is chosen for <M>w</M> and <M>w-w'\in S</M>, then only the factorization of <M>x'</M> of <M>w'</M> with <M>x'\le x</M> can be in the LShape (and if there is no such a factorization, then we have no LShape with <M>x</M> in it), see <Cite Key="AG-GS"></Cite>.
+           The output is the number of LShapes associated to <A>S</A>. These are ways of arranging the set of factorizations of the elements in the Apéry set of the largest generator, so that if one factorization <M>x</M> is chosen for <M>w</M> and <M>w-w'\in S</M>, then only the factorization of <M>x'</M> of <M>w'</M> with <M>x'\le x</M> can be in the LShape (and if there is no such factorization, then we have no LShape with <M>x</M> in it), see <Cite Key="AG-GS"></Cite>.
 
             <Example><![CDATA[
 gap> s:=NumericalSemigroup(4,6,9);;
@@ -112,7 +112,7 @@ true
 <Description>
     <A>S</A> is a numerical semigroup, and <A>f</A> is a pseudo-Frobenius number of <A>S</A>. <P/>
 
-    The output is the list of RF-matrices associated to <A>f</A>. The ith row of each matrix contains the coefficients of a combination of <A>f</A> in terms of the minimal generators of the semigroup, obtained by substraction the ith generator to the factorizations of <A>f</A> plus the ith generator of <A>S</A>, see  <Cite Key="RFMatrix"></Cite>.
+    The output is the list of RF-matrices associated to <A>f</A>. The ith row of each matrix contains the coefficients of a combination of <A>f</A> in terms of the minimal generators of the semigroup, obtained by subtracting the ith generator from the factorizations of <A>f</A> plus the ith generator of <A>S</A>, see  <Cite Key="RFMatrix"></Cite>.
 
             <Example><![CDATA[
 gap> s:=NumericalSemigroup(6, 7, 9, 10);;
@@ -162,7 +162,7 @@ gap> DenumerantFunction(s)(1311);
         <Oper Arg="S, n" Name="DenumerantIdeal" Label="denumerant ideal of semigroup with respect to a number of factorizations"></Oper>
         <Description>
             <A>S</A> is a numerical semigroup and <A>n</A> a nonnegative integer.
-            The output is the ideal of elements in <A>S</A> with more than <A>n</A> factorizations. If we add zero to this set, we obtain what is is called in <Cite Key="komatsu"></Cite> an <A>n</A>-semigroup. 
+            The output is the ideal of elements in <A>S</A> with more than <A>n</A> factorizations. If we add zero to this set, we obtain what is called in <Cite Key="komatsu"></Cite> an <A>n</A>-semigroup. 
 
             <Example><![CDATA[
 gap> s:=NumericalSemigroup(101,113,195,272,278,286);;
@@ -182,7 +182,7 @@ true
         Invariants based on lengths
     </Heading>
 
-    This section is devoted to nonunique factorization invariants based on lengths of factorizations. There are some families of numerical semigroups related to maximal denumerantes; membership tests for these families are provede here.
+    This section is devoted to nonunique factorization invariants based on lengths of factorizations. There are some families of numerical semigroups related to maximal denumerants; membership tests for these families are provided here.
 
     <ManSection>
 
@@ -265,7 +265,7 @@ gap> ElasticityOfNumericalSemigroup(s);
         <Oper Arg="ls" Name="DeltaSet" Label="for a set of integers"/>
         <Func Arg="ls" Name="DeltaSetOfSetOfIntegers"></Func>
         <Description>
-            <A>ls</A> is list of integers.
+            <A>ls</A> is a list of integers.
             The output is the Delta set of the elements in <A>ls</A>, that is, the set of differences of consecutive elements in the list.
 
             <Example><![CDATA[
@@ -307,7 +307,7 @@ true
       <Description>
 
         <A>S</A> is a numerical semigroup.
-        Computes the bound were the periodicity starts for Delta sets of the elements in <A>S</A>; see <Cite Key="GG-MF-VT"></Cite>.
+        Computes the bound where the periodicity starts for Delta sets of the elements in <A>S</A>; see <Cite Key="GG-MF-VT"></Cite>.
 
         <Example><![CDATA[
 gap> s:=NumericalSemigroup(5,7,11);;
@@ -324,7 +324,7 @@ gap> DeltaSetPeriodicityBoundForNumericalSemigroup(s);
         <A>S</A> is a numerical semigroup.
         <P/>
 
-        Computes the element were the periodicity starts for Delta sets of the elements in <A>S</A>.
+        Computes the element where the periodicity starts for Delta sets of the elements in <A>S</A>.
 
         <Example><![CDATA[
 gap> s:=NumericalSemigroup(5,7,11);;
@@ -454,8 +454,8 @@ gap> MaximalDenumerantOfElementInNumericalSemigroup(1311,s);
 
         <Func Arg="ls" Name="MaximalDenumerantOfSetOfFactorizations"></Func>
         <Description>
-            <A>ls</A> is list of factorizations (a list of lists of nonnegative integers with the same length).
-            The output is number of elements in <A>ls</A> with maximal length.
+            <A>ls</A> is a list of factorizations (a list of lists of nonnegative integers with the same length).
+            The output is the number of elements in <A>ls</A> with maximal length.
 
             <Example><![CDATA[
 gap> FactorizationsIntegerWRTList(100,[11,13,15,19]);
@@ -549,7 +549,7 @@ gap> CatenaryDegreeOfSetOfFactorizations(last2);
         <Func Arg="ls" Name="AdjacentCatenaryDegreeOfSetOfFactorizations"></Func>
         <Description>
             <A>ls</A> is a set of factorizations.
-            The output is the adjacent catenary degree of this set of factorizations, that is, the supremum of the distance between to sets of factorizations with adjacent lengths. More precisely, if <M>l_1,\ldots,l_t</M> are the lengths of the factorizations of the elements in <A>ls</A>, and <M>Z_{l_i}</M> is the set of factorizations in <A>ls</A> with length <M>l_i</M>, then the adjacent catenary degree is the maximum of the distances <M>\mathrm d (Z_{l_i},Z_{l_{i+1}})</M>.
+            The output is the adjacent catenary degree of this set of factorizations, that is, the supremum of the distance between two sets of factorizations with adjacent lengths. More precisely, if <M>l_1,\ldots,l_t</M> are the lengths of the factorizations of the elements in <A>ls</A>, and <M>Z_{l_i}</M> is the set of factorizations in <A>ls</A> with length <M>l_i</M>, then the adjacent catenary degree is the maximum of the distances <M>\mathrm d (Z_{l_i},Z_{l_{i+1}})</M>.
 
             <Example><![CDATA[
 gap> FactorizationsIntegerWRTList(100,[11,13,15,19]);
@@ -687,7 +687,7 @@ gap> EqualCatenaryDegreeOfNumericalSemigroup(s);
                     <Description>
                         <A>S</A> is a numerical semigroup.
                         <P/>
-                        The output is the set of elements <M>s</M> in <A>S</A> such that  there exists a minimal  solution to <M>msg\cdot x-msg\cdot y = 0</M>,  such that <M>x,y</M> are factorizations of <M>s</M>, with <M>|x|\le |y|</M>; <M>msg</M> stands the minimal generating system of <A>S</A>. These elements are used to compute the monotone catenary degree of <A>S</A>.
+                        The output is the set of elements <M>s</M> in <A>S</A> such that  there exists a minimal  solution to <M>msg\cdot x-msg\cdot y = 0</M>,  such that <M>x,y</M> are factorizations of <M>s</M>, with <M>|x|\le |y|</M>; <M>msg</M> stands for the minimal generating system of <A>S</A>. These elements are used to compute the monotone catenary degree of <A>S</A>.
 
                         <Example><![CDATA[
 gap> s:=NumericalSemigroup(3,5,7);;
@@ -766,7 +766,7 @@ gap> TameDegreeOfElementInNumericalSemigroup(100,s);
         Primality
     </Heading>
 
-    There are  no primes among the irreducible elements (minimal generators) of a numerical semigroup. However, there is a way to measure how far an element is frome being prime: the <M>\omega</M>-primality. 
+    There are  no primes among the irreducible elements (minimal generators) of a numerical semigroup. However, there is a way to measure how far an element is from being prime: the <M>\omega</M>-primality. 
     
     <ManSection>
          <Oper Arg="n, S" Name="OmegaPrimality" Label="for an element in a numerical semigroup"/>
@@ -847,14 +847,14 @@ gap> OmegaPrimalityOfNumericalSemigroup(s);
     </Heading>
 
        Let <M> S </M> be a numerical semigroup minimally generated by
-        <M> \{m_1,\ldots,m_n\} </M>. The homogenization of <M>S</M>, <M>S^\mathrm{hom}</M> is the semigroup generated by <M>\{(1,0),(1,m_1),\ldots, (1,m_n)\}</M>. The catenary degree of <M>S^\mathrm{hom}</M> coincides with the homogeneous catenary degree of <M>S</M>, and it is between the catenary and the monotone catenary degree of <M>S</M>. The advantage of this catenary degree is that is less costly to compute than the monotone catenary degree, and has some nice interpretations (<Cite Key="GSOSN"></Cite>).  This section contains the auxiliary functions needed to compute the homogeneous catenary degree.
+        <M> \{m_1,\ldots,m_n\} </M>. The homogenization of <M>S</M>, <M>S^\mathrm{hom}</M> is the semigroup generated by <M>\{(1,0),(1,m_1),\ldots, (1,m_n)\}</M>. The catenary degree of <M>S^\mathrm{hom}</M> coincides with the homogeneous catenary degree of <M>S</M>, and it is between the catenary and the monotone catenary degree of <M>S</M>. The advantage of this catenary degree is that it is less costly to compute than the monotone catenary degree, and has some nice interpretations (<Cite Key="GSOSN"></Cite>).  This section contains the auxiliary functions needed to compute the homogeneous catenary degree.
 
     <ManSection>
         <Func Arg="n, S" Name="BelongsToHomogenizationOfNumericalSemigroup"></Func>
         <Description>
 	    <A>S</A> is a numerical semigroup and <A>n</A> a list with two entries (a pair).
 
-            The output is true if the <A>n</A> belongs to the homogenization of <A>S</A>.
+            The output is true if <A>n</A> belongs to the homogenization of <A>S</A>.
 
             <Example><![CDATA[
 gap> s:=NumericalSemigroup(10,11,13);;
@@ -872,7 +872,7 @@ false
         <Description>
 	    <A>S</A> is a numerical semigroup and <A>n</A> a list with two entries (a pair).
 
-            The output is the set of factorizations <A>n</A> in terms of the minimal generating system of the homogenization of <A>S</A>.
+            The output is the set of factorizations of <A>n</A> in terms of the minimal generating system of the homogenization of <A>S</A>.
 
             <Example><![CDATA[
 gap> s:=NumericalSemigroup(10,11,13);;
@@ -1012,7 +1012,7 @@ gap> DivisorsOfElementInNumericalSemigroup(20,s);
         
         The output is the only numerical semigroup whose <M>\nu</M>-sequence is <M><A>nusec</A>\cup \{k,k+1, \ldots\}</M> (with <M>k</M> the last element of <A>nusec</A>).  <P/>
 
-        The implementation is inspired in Theorem 1.54 in <Cite Key="bras-ns-codes"/>.
+        The implementation is inspired by Theorem 1.54 in <Cite Key="bras-ns-codes"/>.
 
             <Example><![CDATA[
 gap> NuSequence:=S->List([1..2*Conductor(S)-Genus(S)],
@@ -1034,7 +1034,7 @@ true
         
         The output is the only numerical semigroup whose <M>\tau</M>-sequence is <M><A>tausec</A>\cup \{l+1,l+1,l+2,l+2, \ldots\}</M> (with <M>l</M> the last element of <A>tausec</A>).  <P/>
 
-        The implementation is inspired in Theorem 1.60 in <Cite Key="bras-ns-codes"/>.
+        The implementation is inspired by Theorem 1.60 in <Cite Key="bras-ns-codes"/>.
 
             <Example><![CDATA[
 gap> tau:=[ 0, 0, 0, 0, 1, 1, 2, 2, 3, 0, 1, 2, 3, 3, 3, 3, 4, 4 ];
@@ -1107,7 +1107,7 @@ Recall that for <M>x,y\in \mathbb{Z}</M>, we write <M>x\le_S y</M> if <M>y-x\in 
 A numerical semigroup <M>S</M> with multiplicity <M>m</M> is said to be pure if the maximal elements of <M>\textrm{Ap}(S,m)</M> with respect to <M>\le_S</M> have all the same order. The semigroup <M>S</M> is M-pure if the maximal elements of <M>\textrm{Ap}(S,m)</M> with respect to <M>\preceq_S</M> have all the same order, <Cite Key="Br"></Cite>.
 
 <P/>
-The numerical semigroup <M>S</M> is said to be homogeneous if for every element in <M>\textrm{Ap}(S,m)</M>, its set of lengths is a singleton (that is, all its a factorizations have the same length), <Cite Key="homogeneous-ns"></Cite>.
+The numerical semigroup <M>S</M> is said to be homogeneous if for every element in <M>\textrm{Ap}(S,m)</M>, its set of lengths is a singleton (that is, all its factorizations have the same length), <Cite Key="homogeneous-ns"></Cite>.
 
 <P/>
 A numerical semigroup <M>S</M> is supersymmetric if it is symmetric, additive, and whenever <M>w+w'=f+m</M> for some <M>w,w'\in \textrm{Ap}(S,m)</M> (with <M>m</M> the multiplicity and <M>f</M> the Frobenius number), we have <M>\textrm{ord}(w+w')=\textrm{ord}(w)+\textrm{ord}(w')</M>, see <Cite Key="BH"></Cite>).

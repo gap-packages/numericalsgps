@@ -4,7 +4,7 @@
                     Irreducible numerical semigroups
                 </Heading>
 
-                In this section we provide membership tests to the two families that conform the set of irreducible numerical semigroups. We also give a procedure to compute the set of all irreducible numerical semigroups with fixed Frobenius number (or equivalently genus, since for irreducible numerical semigroups once the Frobenius number is fixed, so is the genus). Also we give a function to compute the decomposition of a numerical semigroup as an intersection of irreducible numerical semigroups.
+                In this section we provide membership tests for the two families that form the set of irreducible numerical semigroups. We also give a procedure to compute the set of all irreducible numerical semigroups with fixed Frobenius number (or equivalently genus, since for irreducible numerical semigroups once the Frobenius number is fixed, so is the genus). Also we give a function to compute the decomposition of a numerical semigroup as an intersection of irreducible numerical semigroups.
 
                 <ManSection>
                     <Prop Arg="s" Name="IsIrreducible" Label="for numerical semigroups"></Prop>
@@ -92,7 +92,7 @@ gap> FrobeniusNumber(s);
                     <Func Arg="f" Name="IrreducibleNumericalSemigroupsWithFrobeniusNumber"></Func>
                     <Description>
                         <A>f</A> is an integer. The output is the set of all
-                        irreducible numerical semigroups with Frobenius number <A>f</A>. The algorithm is inspired in <Cite Key="BR13"></Cite>.
+                        irreducible numerical semigroups with Frobenius number <A>f</A>. The algorithm is inspired by <Cite Key="BR13"></Cite>.
                         <Example><![CDATA[
 gap> Length(IrreducibleNumericalSemigroupsWithFrobeniusNumber(19));
 20
@@ -118,7 +118,7 @@ gap> Length(IrreducibleNumericalSemigroupsWithFrobeniusNumberAndMultiplicity(31,
                     <Description>
                         <A>s</A> is a numerical semigroup. The output is a set of irreducible
                         numerical semigroups containing it. These elements appear in a minimal
-                        decomposition of <A>s</A> as intersection into irreducibles.
+                        decomposition of <A>s</A> as intersection of irreducibles.
                         <Example><![CDATA[
 gap> DecomposeIntoIrreducibles(NumericalSemigroup(5,6,8));
 [ <Numerical semigroup with 3 generators>,

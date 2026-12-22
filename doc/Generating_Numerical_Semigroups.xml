@@ -107,7 +107,7 @@ true
  <Func Name="NumericalSemigroup" Arg="String, List" Label="by Apery list"/>
 
  <Description>
-   <C>List</C> is an Apéry list. The output is the numerical semigroup whose Apéry set with respect to the length of given list  is <C>List</C>.
+   <C>List</C> is an Apéry list. The output is the numerical semigroup whose Apéry set with respect to the length of the given list  is <C>List</C>.
 			<P/>
 			In the second form, <C>String</C> must be <C>"apery"</C>.
         <Example><![CDATA[

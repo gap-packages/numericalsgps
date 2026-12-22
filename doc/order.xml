@@ -134,7 +134,7 @@ gap> HasseDiagramOfNumericalSemigroup(s,[1,2,3]);
 <ManSection>
   <Oper Name="HasseDiagram" Arg="P"/>
   <Description>
-    <C>P</C> is a posed defined by a numerical semigroup. Returns a binary relation which is the Hasse diagram of <C>P</C>.
+    <C>P</C> is a poset defined by a numerical semigroup. Returns a binary relation which is the Hasse diagram of <C>P</C>.
 <Example><![CDATA[
 gap> s:=NumericalSemigroup(3,5,7);;
 gap> p:=PosetNS(s,Gaps(s));;
